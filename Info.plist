@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>Tonregler</string>
+    <key>CFBundleDisplayName</key><string>Tonregler</string>
+    <key>CFBundleIdentifier</key><string>de.alexander.tonregler</string>
+    <key>CFBundleExecutable</key><string>Tonregler</string>
+    <key>CFBundleIconFile</key><string>Tonregler</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.3</string>
+    <key>CFBundleVersion</key><string>10</string>
+    <key>LSMinimumSystemVersion</key><string>14.4</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>Tonregler braucht den Ton deiner Apps, um deren Lautstärke einzeln zu regeln. Es wird nichts aufgezeichnet.</string>
+</dict>
+</plist>
